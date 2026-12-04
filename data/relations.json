@@ -1,0 +1,19 @@
+{
+  "description": "Curation layer for humanity2046_dataset_v1.json. The seed dataset itself is never modified; this file links records that describe the same milestone from different angles and lists records held back from public display.",
+  "related_groups": [
+    { "ids": ["HEA-005", "AI-005"], "note": "AlphaFold2 (2020) seen from health and from AI" },
+    { "ids": ["HEA-006", "AI-007"], "note": "AlphaFold Protein Structure Database (launch 2021, expansion 2022)" },
+    { "ids": ["HEA-010", "AI-009"], "note": "AlphaFold 3 (2024) seen from health and from AI" },
+    { "ids": ["ENE-003", "HUM-003"], "note": "Paris Agreement (2015) seen from energy and from society" },
+    { "ids": ["HEA-001", "HEA-009"], "note": "HPV vaccines (2006): availability and national programmes" },
+    { "ids": ["HEA-002", "HEA-007"], "note": "CRISPR: from discovery to first approved therapy" },
+    { "ids": ["AI-001", "AI-002"], "note": "ImageNet enabled the AlexNet result" },
+    { "ids": ["SPA-005", "SPA-006"], "note": "Perseverance carried Ingenuity to Mars" },
+    { "ids": ["DIG-008", "DIG-009"], "note": "Quantum computing research motivates post-quantum cryptography" },
+    { "ids": ["HUM-004", "HUM-005", "HUM-009"], "note": "Disability rights, rehabilitation and assistive technology" },
+    { "ids": ["AI-008", "HUM-008"], "note": "Responsible-AI governance frameworks" }
+  ],
+  "withheld": {
+    "AI-010": "Dataset author flagged this record as a broad trend that needs a specific milestone before publication."
+  }
+}

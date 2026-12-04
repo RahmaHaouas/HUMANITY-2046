@@ -1,0 +1,247 @@
+{
+  "dataset_name": "HUMANITY 2046 - Future Scenarios v1",
+  "coverage": "2027-2046",
+  "disclaimer": "EVERY RECORD IN THIS FILE IS IMAGINED. None of these events has happened. They are speculative scenarios written for the museum's future wing and must never be presented as historical fact. 'future_scenario' = an extrapolation of a documented trend; 'fiction' = an invented innovation. People and organisations are deliberately generic.",
+  "records": [
+    {
+      "id": "FUT-HEA-001", "title": "Personalised mRNA cancer vaccines enter routine trials", "theme": "health", "year": 2028,
+      "status": "future_scenario", "type": "vaccine_technology",
+      "description": "In this scenario, vaccines designed from the mutations of each patient's own tumour move from small studies into routine clinical trials in many hospitals.",
+      "impact": "Imagined impact: cancer treatment becomes more individual, while cost and equal access become the central debate.",
+      "people_or_organizations": ["Imagined: hospital research networks"],
+      "basis": ["HEA-004", "HEA-003"]
+    },
+    {
+      "id": "FUT-HEA-002", "title": "The Cellular Weather Map", "theme": "health", "year": 2031,
+      "status": "fiction", "type": "preventive_medicine",
+      "description": "An invented skin patch reads a few blood biomarkers continuously and turns them into a simple daily 'health forecast', like a weather report for the body.",
+      "impact": "Imagined impact: earlier consultations for silent conditions, together with new questions about the privacy of biological data.",
+      "people_or_organizations": ["Fictional: Open Biosensing Consortium"],
+      "basis": []
+    },
+    {
+      "id": "FUT-HEA-003", "title": "In-body gene editing for common inherited conditions", "theme": "health", "year": 2035,
+      "status": "future_scenario", "type": "gene_therapy",
+      "description": "In this scenario, gene-editing therapies delivered directly inside the body, rather than to cells removed from the patient, become available for several frequent inherited diseases.",
+      "impact": "Imagined impact: one-time treatments replace lifelong care for some patients; long-term safety follow-up becomes essential.",
+      "people_or_organizations": ["Imagined: international clinical consortia"],
+      "basis": ["HEA-002", "HEA-007"]
+    },
+    {
+      "id": "FUT-HEA-004", "title": "The rehabilitation exosuit that learns with its wearer", "theme": "health", "year": 2040,
+      "status": "fiction", "type": "rehabilitation_technology",
+      "description": "A fictional lightweight exosuit adapts its assistance session after session, giving less help as the wearer's own strength and control return.",
+      "impact": "Imagined impact: rehabilitation continues at home, guided by therapists who review the suit's progress data remotely.",
+      "people_or_organizations": ["Fictional: rehabilitation engineering teams"],
+      "basis": ["HUM-009"]
+    },
+    {
+      "id": "FUT-HEA-005", "title": "A platform antiviral ready before the next outbreak", "theme": "health", "year": 2045,
+      "status": "fiction", "type": "pandemic_preparedness",
+      "description": "An invented family of broad-spectrum antivirals is kept pre-approved and can be adapted within weeks to a newly emerging virus.",
+      "impact": "Imagined impact: the time between detecting a new virus and having a treatment shrinks from years to weeks.",
+      "people_or_organizations": ["Fictional: Global Preparedness Network"],
+      "basis": ["HEA-004"]
+    },
+    {
+      "id": "FUT-AI-001", "title": "Research assistants check every citation by default", "theme": "ai", "year": 2027,
+      "status": "future_scenario", "type": "responsible_ai",
+      "description": "In this scenario, AI writing and research assistants routinely verify that each reference they cite exists and supports the claim, and flag the ones they cannot verify.",
+      "impact": "Imagined impact: fabricated references become rare, and readers can see which statements are backed by sources.",
+      "people_or_organizations": ["Imagined: AI developers and academic publishers"],
+      "basis": ["AI-006", "AI-008"]
+    },
+    {
+      "id": "FUT-AI-002", "title": "Museum guides that know when to stay silent", "theme": "ai", "year": 2030,
+      "status": "fiction", "type": "human_ai_interaction",
+      "description": "Fictional AI guides, like this museum's own Mnémo, answer only from curated collections, cite their sources and stay quiet unless a visitor asks for help.",
+      "impact": "Imagined impact: cultural institutions use AI to make collections more accessible without inventing history.",
+      "people_or_organizations": ["Fictional: network of museums and archives"],
+      "basis": ["AI-008", "HUM-008"]
+    },
+    {
+      "id": "FUT-AI-003", "title": "Capable AI runs on everyday low-power devices", "theme": "ai", "year": 2033,
+      "status": "future_scenario", "type": "efficient_ai",
+      "description": "In this scenario, efficient models run locally on phones, hearing aids and classroom tablets without a permanent internet connection.",
+      "impact": "Imagined impact: AI assistance reaches places with poor connectivity, and more personal data stays on the device.",
+      "people_or_organizations": ["Imagined: hardware and open-source AI communities"],
+      "basis": ["AI-004"]
+    },
+    {
+      "id": "FUT-AI-004", "title": "The Open Reasoning Commons", "theme": "ai", "year": 2038,
+      "status": "fiction", "type": "open_science",
+      "description": "An invented public library of AI reasoning traces lets scientists inspect, replay and challenge how an AI reached a scientific conclusion.",
+      "impact": "Imagined impact: AI-assisted discoveries can be audited like laboratory notebooks.",
+      "people_or_organizations": ["Fictional: international open-science foundation"],
+      "basis": ["AI-005"]
+    },
+    {
+      "id": "FUT-AI-005", "title": "Every answer shows its uncertainty", "theme": "ai", "year": 2044,
+      "status": "fiction", "type": "trustworthy_ai",
+      "description": "A fictional standard requires AI systems to display how confident they are and what evidence they used, in a form anyone can read.",
+      "impact": "Imagined impact: people learn to weigh AI answers the way they weigh a weather forecast.",
+      "people_or_organizations": ["Fictional: global standards bodies"],
+      "basis": ["AI-008"]
+    },
+    {
+      "id": "FUT-ENE-001", "title": "Long-duration storage keeps renewable grids running overnight", "theme": "energy", "year": 2029,
+      "status": "future_scenario", "type": "energy_storage",
+      "description": "In this scenario, storage systems able to deliver power for many hours become common on electricity grids, smoothing the daily cycle of solar power.",
+      "impact": "Imagined impact: fewer fossil-fuel plants are needed to cover evenings and windless periods.",
+      "people_or_organizations": ["Imagined: grid operators and storage developers"],
+      "basis": ["ENE-008", "ENE-005"]
+    },
+    {
+      "id": "FUT-ENE-002", "title": "Buildings wrapped in solar skin", "theme": "energy", "year": 2032,
+      "status": "fiction", "type": "solar_energy",
+      "description": "Invented flexible tandem solar films cover facades and windows, turning whole buildings into quiet power stations.",
+      "impact": "Imagined impact: cities produce a large share of their own daytime electricity.",
+      "people_or_organizations": ["Fictional: architecture and photovoltaics studios"],
+      "basis": ["ENE-007"]
+    },
+    {
+      "id": "FUT-ENE-003", "title": "A fusion pilot plant sends power to a grid", "theme": "energy", "year": 2036,
+      "status": "future_scenario", "type": "fusion_energy",
+      "description": "In this scenario, an experimental fusion facility delivers a small, sustained amount of electricity to a public grid for the first time.",
+      "impact": "Imagined impact: a symbolic milestone, still far from cheap fusion electricity at scale.",
+      "people_or_organizations": ["Imagined: international fusion programmes"],
+      "basis": ["ENE-009"]
+    },
+    {
+      "id": "FUT-ENE-004", "title": "Ocean kelp forests as carbon gardens", "theme": "energy", "year": 2041,
+      "status": "fiction", "type": "climate_technology",
+      "description": "Fictional monitored kelp farms capture carbon, restore marine habitats and provide materials, with satellites verifying how much carbon is actually stored.",
+      "impact": "Imagined impact: coastal communities earn income from restoring ecosystems.",
+      "people_or_organizations": ["Fictional: coastal cooperatives and marine scientists"],
+      "basis": ["ENE-003"]
+    },
+    {
+      "id": "FUT-ENE-005", "title": "The circular grid", "theme": "energy", "year": 2046,
+      "status": "fiction", "type": "sustainable_infrastructure",
+      "description": "In this invented future, solar panels, turbine blades and batteries are designed from the start to be fully recycled into new equipment.",
+      "impact": "Imagined impact: the energy transition stops depending on ever-growing mining.",
+      "people_or_organizations": ["Fictional: circular-materials alliance"],
+      "basis": ["ENE-010"]
+    },
+    {
+      "id": "FUT-DIG-001", "title": "Major internet protocols complete post-quantum migration", "theme": "digital", "year": 2027,
+      "status": "future_scenario", "type": "cybersecurity_quantum",
+      "description": "In this scenario, the most widely used secure-connection protocols switch to post-quantum algorithms by default.",
+      "impact": "Imagined impact: data recorded today becomes much harder to decrypt with future quantum computers.",
+      "people_or_organizations": ["Imagined: standards bodies and browser developers"],
+      "basis": ["DIG-008"]
+    },
+    {
+      "id": "FUT-DIG-002", "title": "Personal data vaults", "theme": "digital", "year": 2030,
+      "status": "fiction", "type": "digital_rights",
+      "description": "Invented personal vaults let each person hold their own data and grant temporary, revocable access to services.",
+      "impact": "Imagined impact: control over personal data shifts back towards individuals.",
+      "people_or_organizations": ["Fictional: digital-rights foundations"],
+      "basis": ["HUM-010"]
+    },
+    {
+      "id": "FUT-DIG-003", "title": "Error-corrected quantum computers help design new materials", "theme": "digital", "year": 2034,
+      "status": "future_scenario", "type": "quantum_computing",
+      "description": "In this scenario, quantum computers with error correction simulate molecules that classical computers cannot handle, helping chemists design catalysts and battery materials.",
+      "impact": "Imagined impact: a first practical quantum advantage in chemistry, limited to specific problems.",
+      "people_or_organizations": ["Imagined: academic and industrial quantum laboratories"],
+      "basis": ["DIG-009"]
+    },
+    {
+      "id": "FUT-DIG-004", "title": "The self-healing network", "theme": "digital", "year": 2039,
+      "status": "fiction", "type": "network_resilience",
+      "description": "A fictional network architecture detects failures and attacks and reroutes traffic automatically, keeping hospitals and emergency services online.",
+      "impact": "Imagined impact: outages caused by single failures become rare.",
+      "people_or_organizations": ["Fictional: network engineering community"],
+      "basis": ["DIG-007"]
+    },
+    {
+      "id": "FUT-DIG-005", "title": "Libraries archive knowledge in DNA", "theme": "digital", "year": 2043,
+      "status": "fiction", "type": "data_storage",
+      "description": "Invented DNA archives let libraries store vast collections in a few grams of material designed to last for centuries.",
+      "impact": "Imagined impact: humanity's digital memory becomes far more durable and compact.",
+      "people_or_organizations": ["Fictional: international library alliance"],
+      "basis": []
+    },
+    {
+      "id": "FUT-SPA-001", "title": "Astronauts return to the surface of the Moon", "theme": "space", "year": 2028,
+      "status": "future_scenario", "type": "human_spaceflight",
+      "description": "In this scenario, a crewed mission lands near the lunar south pole, the first human landing on the Moon since 1972.",
+      "impact": "Imagined impact: the start of longer stays on the Moon and tests of technologies for Mars.",
+      "people_or_organizations": ["Imagined: international lunar exploration partners"],
+      "basis": ["SPA-009"]
+    },
+    {
+      "id": "FUT-SPA-002", "title": "Mars samples studied in laboratories on Earth", "theme": "space", "year": 2031,
+      "status": "future_scenario", "type": "planetary_science",
+      "description": "In this scenario, rock samples collected on Mars reach Earth and are studied with laboratory instruments too large to send into space.",
+      "impact": "Imagined impact: the strongest test so far of whether Mars ever hosted microbial life.",
+      "people_or_organizations": ["Imagined: planetary science teams"],
+      "basis": ["SPA-005"]
+    },
+    {
+      "id": "FUT-SPA-003", "title": "A radio observatory on the far side of the Moon", "theme": "space", "year": 2035,
+      "status": "fiction", "type": "astronomy",
+      "description": "An invented array of antennas on the lunar far side, shielded from Earth's radio noise, listens to the faint signals of the early universe.",
+      "impact": "Imagined impact: astronomers observe the cosmic 'dark ages' before the first stars.",
+      "people_or_organizations": ["Fictional: lunar astronomy collaboration"],
+      "basis": ["SPA-007"]
+    },
+    {
+      "id": "FUT-SPA-004", "title": "The first crew orbits Mars", "theme": "space", "year": 2039,
+      "status": "fiction", "type": "human_spaceflight",
+      "description": "In this invented mission, astronauts travel to Mars orbit and operate robots on the surface in near real time.",
+      "impact": "Imagined impact: human exploration reaches another planet, years before a crewed landing.",
+      "people_or_organizations": ["Fictional: international crew"],
+      "basis": ["SPA-006"]
+    },
+    {
+      "id": "FUT-SPA-005", "title": "Candidate signs of life in an exoplanet's atmosphere", "theme": "space", "year": 2046,
+      "status": "fiction", "type": "astrobiology",
+      "description": "In this invented scenario, telescopes detect a combination of gases in a distant planet's atmosphere that is hard to explain without life; scientists stress that it is a candidate, not proof.",
+      "impact": "Imagined impact: a worldwide effort to confirm or rule out the signal.",
+      "people_or_organizations": ["Fictional: exoplanet astronomy community"],
+      "basis": ["SPA-002", "SPA-007"]
+    },
+    {
+      "id": "FUT-HUM-001", "title": "Accessibility by default in public digital services", "theme": "humanity", "year": 2027,
+      "status": "future_scenario", "type": "digital_accessibility",
+      "description": "In this scenario, most public online services are designed to be accessible from the start rather than corrected afterwards.",
+      "impact": "Imagined impact: people with disabilities face fewer barriers when using everyday services.",
+      "people_or_organizations": ["Imagined: public administrations and disability organisations"],
+      "basis": ["HUM-006", "HUM-005"]
+    },
+    {
+      "id": "FUT-HUM-002", "title": "The 2030 Agenda reaches its deadline", "theme": "humanity", "year": 2030,
+      "status": "future_scenario", "type": "global_cooperation",
+      "description": "In this scenario, countries review progress at the deadline of the Sustainable Development Goals and agree on what should follow them.",
+      "impact": "Imagined impact: a new global framework built on the lessons of the SDGs.",
+      "people_or_organizations": ["Imagined: United Nations Member States"],
+      "basis": ["HUM-002"]
+    },
+    {
+      "id": "FUT-HUM-003", "title": "Every classroom speaks every language", "theme": "humanity", "year": 2033,
+      "status": "fiction", "type": "education_innovation",
+      "description": "Invented real-time translation and captioning lets pupils follow lessons in their own language, including sign languages.",
+      "impact": "Imagined impact: newly arrived and deaf pupils take part in class from day one.",
+      "people_or_organizations": ["Fictional: open education alliance"],
+      "basis": ["HUM-001"]
+    },
+    {
+      "id": "FUT-HUM-004", "title": "Assistive technology for everyone who needs it", "theme": "humanity", "year": 2037,
+      "status": "fiction", "type": "assistive_technology",
+      "description": "In this invented future, an international programme guarantees affordable wheelchairs, hearing aids, prostheses and digital aids to everyone who needs them.",
+      "impact": "Imagined impact: millions of people gain independence, education and work opportunities.",
+      "people_or_organizations": ["Fictional: global assistive-technology fund"],
+      "basis": ["HUM-009", "HUM-004"]
+    },
+    {
+      "id": "FUT-HUM-005", "title": "A citizens' assembly for the long-term future", "theme": "humanity", "year": 2042,
+      "status": "fiction", "type": "democratic_innovation",
+      "description": "An invented global assembly of randomly selected citizens advises governments on decisions with consequences beyond 2100.",
+      "impact": "Imagined impact: future generations gain a voice in today's decisions.",
+      "people_or_organizations": ["Fictional: assembly of randomly selected citizens"],
+      "basis": ["HUM-002"]
+    }
+  ]
+}

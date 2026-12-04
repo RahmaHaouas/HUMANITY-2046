@@ -1,0 +1,1422 @@
+{
+  "dataset_name": "HUMANITY 2046 - Seed Dataset v1",
+  "coverage": "2006-2025 (selected milestones; not exhaustive)",
+  "record_count": 60,
+  "language": "English",
+  "notes": [
+    "Historical seed records. Each record requires human review before public exhibition.",
+    "A source URL is supplied for verification; it may be a broad official timeline rather than a record-specific page.",
+    "Do not infer that a source validates every detail in the summary without checking it.",
+    "Media URLs are intentionally empty. Select images or 3D assets separately and record their exact license.",
+    "Some records describe a broad trend rather than a single invention; these are flagged in confidence_note."
+  ],
+  "records": [
+    {
+      "id": "HEA-001",
+      "title": "HPV vaccines become available",
+      "theme": "health",
+      "year": 2006,
+      "status": "historical",
+      "type": "medical_innovation",
+      "description": "Prophylactic vaccines against human papillomavirus became available, offering prevention against HPV types associated with cervical and other cancers.",
+      "impact": "A major preventive-health advance, with population impact depending on vaccination access and coverage.",
+      "people_or_organizations": [
+        "Vaccine research and public-health teams"
+      ],
+      "source": {
+        "name": "World Health Organization",
+        "url": "https://www.who.int/teams/health-product-policy-and-standards/standards-and-specifications/norms-and-standards/vaccine-standardization/human-papillomavirus"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HEA-002",
+      "title": "CRISPR-Cas9 gene-editing breakthrough",
+      "theme": "health",
+      "year": 2012,
+      "status": "historical",
+      "type": "biotechnology",
+      "description": "Researchers demonstrated that CRISPR-Cas9 could be programmed to cut DNA at targeted locations, helping establish a versatile genome-editing method.",
+      "impact": "Opened new research and therapeutic possibilities while raising important safety and ethics questions.",
+      "people_or_organizations": [
+        "Emmanuelle Charpentier",
+        "Jennifer Doudna"
+      ],
+      "source": {
+        "name": "Nobel Prize / foundational CRISPR research",
+        "url": "https://www.nobelprize.org/prizes/chemistry/2020/summary/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HEA-003",
+      "title": "First CAR T-cell therapy approved in the United States",
+      "theme": "health",
+      "year": 2017,
+      "status": "historical",
+      "type": "immunotherapy",
+      "description": "The FDA approved tisagenlecleucel, a CAR T-cell therapy, for certain young patients with B-cell precursor acute lymphoblastic leukemia.",
+      "impact": "Established a new form of personalized cancer immunotherapy for selected blood cancers.",
+      "people_or_organizations": [
+        "FDA",
+        "University of Pennsylvania research team",
+        "Novartis"
+      ],
+      "source": {
+        "name": "U.S. FDA",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-brings-first-gene-therapy-united-states"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HEA-004",
+      "title": "mRNA COVID-19 vaccines authorized",
+      "theme": "health",
+      "year": 2020,
+      "status": "historical",
+      "type": "vaccine_technology",
+      "description": "mRNA vaccine platforms were rapidly developed and authorized for emergency use against COVID-19, demonstrating the potential of nucleic-acid vaccine technology at global scale.",
+      "impact": "Helped reduce severe disease and accelerated investment in mRNA vaccine research.",
+      "people_or_organizations": [
+        "BioNTech",
+        "Pfizer",
+        "Moderna",
+        "public research teams"
+      ],
+      "source": {
+        "name": "WHO",
+        "url": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/covid-19-vaccines"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HEA-005",
+      "title": "AlphaFold2 predicts protein structures with high accuracy",
+      "theme": "health",
+      "year": 2020,
+      "status": "historical",
+      "type": "computational_biology",
+      "description": "AlphaFold2 achieved a major breakthrough in predicting three-dimensional protein structures from amino-acid sequences.",
+      "impact": "Expanded access to structural predictions and accelerated work in biology, drug discovery and disease research.",
+      "people_or_organizations": [
+        "DeepMind research team"
+      ],
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/science/alphafold/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HEA-006",
+      "title": "AlphaFold Protein Structure Database launched",
+      "theme": "health",
+      "year": 2021,
+      "status": "historical",
+      "type": "open_science",
+      "description": "DeepMind and EMBL-EBI launched an open database of predicted protein structures, making large-scale structural predictions available to researchers.",
+      "impact": "Made protein-structure information more accessible to laboratories worldwide.",
+      "people_or_organizations": [
+        "Google DeepMind",
+        "EMBL-EBI"
+      ],
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/science/alphafold/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HEA-007",
+      "title": "First CRISPR-based therapy approved",
+      "theme": "health",
+      "year": 2023,
+      "status": "historical",
+      "type": "gene_therapy",
+      "description": "Regulators in the United Kingdom and United States approved the first therapies using CRISPR-based genome editing for sickle cell disease and, in the US, transfusion-dependent beta thalassemia.",
+      "impact": "Marked a transition of CRISPR from laboratory research to an approved therapeutic approach.",
+      "people_or_organizations": [
+        "Casgevy development teams",
+        "Vertex Pharmaceuticals",
+        "CRISPR Therapeutics"
+      ],
+      "source": {
+        "name": "U.S. FDA",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HEA-008",
+      "title": "First living reference material for monoclonal-antibody production",
+      "theme": "health",
+      "year": 2025,
+      "status": "historical",
+      "type": "biopharmaceutical_quality",
+      "description": "NIST released a living reference material designed to support measurement and quality practices in monoclonal-antibody biopharmaceutical production.",
+      "impact": "Supports more consistent development and quality assessment of biologic medicines.",
+      "people_or_organizations": [
+        "NIST researchers"
+      ],
+      "source": {
+        "name": "NIST",
+        "url": "https://www.nist.gov/timeline"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HEA-009",
+      "title": "HPV vaccination expands across national programmes",
+      "theme": "health",
+      "year": 2006,
+      "status": "historical",
+      "type": "public_health",
+      "description": "The WHO tracks the introduction of HPV vaccination in national immunization programmes, documenting adoption across countries over time.",
+      "impact": "Provides a measurable example of how a biomedical innovation becomes a public-health intervention.",
+      "people_or_organizations": [
+        "World Health Organization",
+        "National immunization programmes"
+      ],
+      "source": {
+        "name": "WHO Immunization Data",
+        "url": "https://immunizationdata.who.int/global/wiise-detail-page/introduction-of-hpv-%28human-papilloma-virus%29-vaccine"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HEA-010",
+      "title": "AI-assisted protein interaction prediction with AlphaFold 3",
+      "theme": "health",
+      "year": 2024,
+      "status": "historical",
+      "type": "computational_biology",
+      "description": "AlphaFold 3 extended structure prediction to interactions involving proteins and other biological molecules.",
+      "impact": "Offers researchers new computational tools for studying molecular interactions; predictions still require scientific interpretation and validation.",
+      "people_or_organizations": [
+        "Google DeepMind",
+        "Isomorphic Labs"
+      ],
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/science/alphafold/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "AI-001",
+      "title": "ImageNet dataset established",
+      "theme": "ai",
+      "year": 2009,
+      "status": "historical",
+      "type": "machine_learning_dataset",
+      "description": "ImageNet provided a large, carefully labelled image dataset that became a key benchmark for visual-recognition research.",
+      "impact": "Demonstrated the importance of large labelled datasets in modern machine learning.",
+      "people_or_organizations": [
+        "Fei-Fei Li",
+        "ImageNet research team"
+      ],
+      "source": {
+        "name": "National Academies Press",
+        "url": "https://www.nationalacademies.org/read/27873/chapter/6"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "AI-002",
+      "title": "AlexNet advances deep-learning image recognition",
+      "theme": "ai",
+      "year": 2012,
+      "status": "historical",
+      "type": "deep_learning",
+      "description": "A deep convolutional neural network called AlexNet achieved a major performance improvement in the ImageNet visual-recognition challenge.",
+      "impact": "Helped trigger wider adoption of deep neural networks in computer vision.",
+      "people_or_organizations": [
+        "Alex Krizhevsky",
+        "Ilya Sutskever",
+        "Geoffrey Hinton"
+      ],
+      "source": {
+        "name": "National Academies Press",
+        "url": "https://www.nationalacademies.org/read/27873/chapter/6"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "AI-003",
+      "title": "AlphaGo defeats Lee Sedol",
+      "theme": "ai",
+      "year": 2016,
+      "status": "historical",
+      "type": "reinforcement_learning",
+      "description": "DeepMind's AlphaGo defeated Go champion Lee Sedol in a widely watched match, using deep neural networks and search.",
+      "impact": "Showed that machine-learning systems could master a highly complex strategic game and stimulated new AI research.",
+      "people_or_organizations": [
+        "DeepMind",
+        "Lee Sedol"
+      ],
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/research/alphago/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "AI-004",
+      "title": "Transformer architecture introduced",
+      "theme": "ai",
+      "year": 2017,
+      "status": "historical",
+      "type": "neural_network_architecture",
+      "description": "The research paper 'Attention Is All You Need' introduced the Transformer architecture, based on attention mechanisms.",
+      "impact": "Became a foundational architecture for many language, vision and multimodal AI systems.",
+      "people_or_organizations": [
+        "Ashish Vaswani and co-authors"
+      ],
+      "source": {
+        "name": "NeurIPS paper",
+        "url": "https://arxiv.org/abs/1706.03762"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "AI-005",
+      "title": "AlphaFold2 solves a major protein-folding challenge",
+      "theme": "ai",
+      "year": 2020,
+      "status": "historical",
+      "type": "scientific_ai",
+      "description": "AlphaFold2 achieved highly accurate protein-structure predictions in the CASP14 assessment.",
+      "impact": "Connected AI advances with practical scientific discovery in structural biology.",
+      "people_or_organizations": [
+        "DeepMind research team"
+      ],
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/science/alphafold/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "AI-006",
+      "title": "Generative AI chat assistants reach mass public use",
+      "theme": "ai",
+      "year": 2022,
+      "status": "historical",
+      "type": "generative_ai",
+      "description": "Conversational generative-AI systems became widely accessible to the public, enabling natural-language interaction for writing, learning and coding.",
+      "impact": "Changed how many people interact with software and raised questions about accuracy, bias, privacy and responsible use.",
+      "people_or_organizations": [
+        "Research and engineering teams across the AI field"
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/chatgpt/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "AI-007",
+      "title": "AlphaFold database expands to over 200 million protein structures",
+      "theme": "ai",
+      "year": 2022,
+      "status": "historical",
+      "type": "scientific_ai_open_data",
+      "description": "The AlphaFold Protein Structure Database was expanded to include predicted structures for nearly all catalogued proteins known to science at the time.",
+      "impact": "Provided a large open resource for biological research.",
+      "people_or_organizations": [
+        "Google DeepMind",
+        "EMBL-EBI"
+      ],
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/science/alphafold/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "AI-008",
+      "title": "AI risk-management framework published",
+      "theme": "ai",
+      "year": 2023,
+      "status": "historical",
+      "type": "responsible_ai",
+      "description": "NIST published its AI Risk Management Framework to help organizations identify and manage risks associated with AI systems.",
+      "impact": "Provided a practical structure for trustworthy AI governance and risk assessment.",
+      "people_or_organizations": [
+        "NIST"
+      ],
+      "source": {
+        "name": "NIST",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "AI-009",
+      "title": "AlphaFold 3 predicts interactions among biomolecules",
+      "theme": "ai",
+      "year": 2024,
+      "status": "historical",
+      "type": "scientific_ai",
+      "description": "AlphaFold 3 extended AI-based prediction to interactions among proteins, DNA, RNA, ligands and other molecules.",
+      "impact": "Expanded computational support for studying biological systems and potential drug targets.",
+      "people_or_organizations": [
+        "Google DeepMind",
+        "Isomorphic Labs"
+      ],
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/science/alphafold/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "AI-010",
+      "title": "AI systems become multimodal assistants",
+      "theme": "ai",
+      "year": 2024,
+      "status": "historical",
+      "type": "multimodal_ai",
+      "description": "A new generation of AI assistants increasingly combined text, image, audio and other input or output modalities.",
+      "impact": "Made human-computer interaction more flexible, while making evaluation, provenance and safety increasingly important.",
+      "people_or_organizations": [
+        "Multiple research and engineering teams"
+      ],
+      "source": {
+        "name": "NIST AI Risk Management Framework",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "Broad trend; this entry needs a more specific product or research milestone before final publication"
+    },
+    {
+      "id": "ENE-001",
+      "title": "SunShot Initiative accelerates solar cost reduction",
+      "theme": "energy",
+      "year": 2011,
+      "status": "historical",
+      "type": "solar_energy",
+      "description": "The U.S. Department of Energy announced the SunShot Initiative to drive down the total cost of photovoltaic systems.",
+      "impact": "Helped coordinate research, manufacturing and deployment efforts aimed at making solar power more competitive.",
+      "people_or_organizations": [
+        "U.S. Department of Energy",
+        "National laboratories",
+        "Industry"
+      ],
+      "source": {
+        "name": "U.S. Department of Energy",
+        "url": "https://www.energy.gov/cmei/systems/solar-achievements-timeline"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "ENE-002",
+      "title": "Solar photovoltaic deployment scales globally",
+      "theme": "energy",
+      "year": 2015,
+      "status": "historical",
+      "type": "renewable_energy",
+      "description": "Solar photovoltaic technology continued its transition from a niche energy source to a major component of electricity systems.",
+      "impact": "Expanded low-carbon electricity options and created new challenges around grid integration and storage.",
+      "people_or_organizations": [
+        "Researchers, manufacturers and energy operators worldwide"
+      ],
+      "source": {
+        "name": "IEA Renewables",
+        "url": "https://www.iea.org/reports/renewables-2024"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "ENE-003",
+      "title": "Paris Agreement adopted",
+      "theme": "energy",
+      "year": 2015,
+      "status": "historical",
+      "type": "climate_policy",
+      "description": "Countries adopted the Paris Agreement, establishing a global framework to limit global warming and strengthen climate action.",
+      "impact": "Created a shared international framework for national climate targets and reporting.",
+      "people_or_organizations": [
+        "UN Framework Convention on Climate Change parties"
+      ],
+      "source": {
+        "name": "UNFCCC",
+        "url": "https://unfccc.int/process-and-meetings/the-paris-agreement"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "ENE-004",
+      "title": "First commercial offshore wind farms expand",
+      "theme": "energy",
+      "year": 2010,
+      "status": "historical",
+      "type": "wind_energy",
+      "description": "Offshore wind capacity expanded during the 2010s as turbine size, installation methods and project experience improved.",
+      "impact": "Opened opportunities for large-scale renewable electricity generation in coastal regions.",
+      "people_or_organizations": [
+        "Offshore wind research and industry teams"
+      ],
+      "source": {
+        "name": "IEA",
+        "url": "https://www.iea.org/energy-system/renewables/wind"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "ENE-005",
+      "title": "Lithium-ion batteries enable wider electrification",
+      "theme": "energy",
+      "year": 2010,
+      "status": "historical",
+      "type": "energy_storage",
+      "description": "Advances in lithium-ion battery manufacturing, cost and performance supported broader adoption in portable electronics and electric vehicles.",
+      "impact": "Made rechargeable energy storage central to mobility and distributed energy systems.",
+      "people_or_organizations": [
+        "Battery researchers and manufacturers"
+      ],
+      "source": {
+        "name": "Nobel Prize",
+        "url": "https://www.nobelprize.org/prizes/chemistry/2019/summary/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "ENE-006",
+      "title": "Renewable power becomes a central global investment area",
+      "theme": "energy",
+      "year": 2020,
+      "status": "historical",
+      "type": "energy_transition",
+      "description": "Renewable energy technologies continued to expand in electricity generation and investment, supported by falling technology costs and policy measures.",
+      "impact": "Accelerated the energy transition while highlighting the need for grids, storage and reliable supply chains.",
+      "people_or_organizations": [
+        "Governments, utilities and renewable-energy industry"
+      ],
+      "source": {
+        "name": "IEA Renewables",
+        "url": "https://www.iea.org/reports/renewables-2024"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "ENE-007",
+      "title": "Perovskite-silicon tandem solar cells advance",
+      "theme": "energy",
+      "year": 2023,
+      "status": "historical",
+      "type": "solar_cell_research",
+      "description": "Research and industrial development advanced tandem solar cells that combine perovskite and silicon layers to improve photovoltaic conversion potential.",
+      "impact": "Offers a route to higher-efficiency solar modules, although durability and large-scale manufacturing remain important challenges.",
+      "people_or_organizations": [
+        "Solar research laboratories and manufacturers"
+      ],
+      "source": {
+        "name": "NREL",
+        "url": "https://www.nrel.gov/pv/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "ENE-008",
+      "title": "Grid-scale battery storage grows",
+      "theme": "energy",
+      "year": 2023,
+      "status": "historical",
+      "type": "energy_storage",
+      "description": "Large battery energy-storage installations expanded to help balance variable renewable generation and electricity demand.",
+      "impact": "Improves grid flexibility and supports integration of wind and solar power.",
+      "people_or_organizations": [
+        "Grid operators and storage developers"
+      ],
+      "source": {
+        "name": "IEA",
+        "url": "https://www.iea.org/energy-system/electricity/grid-scale-storage"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "ENE-009",
+      "title": "Fusion ignition demonstrated at the National Ignition Facility",
+      "theme": "energy",
+      "year": 2022,
+      "status": "historical",
+      "type": "fusion_energy",
+      "description": "Researchers at the U.S. National Ignition Facility reported a fusion experiment that produced more fusion energy than the laser energy delivered to the target.",
+      "impact": "A major scientific milestone in inertial-confinement fusion, not proof of a commercial power plant.",
+      "people_or_organizations": [
+        "Lawrence Livermore National Laboratory team"
+      ],
+      "source": {
+        "name": "U.S. Department of Energy",
+        "url": "https://www.energy.gov/articles/doe-national-laboratory-makes-history-achieving-fusion-ignition"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "ENE-010",
+      "title": "Global renewable capacity continues to grow",
+      "theme": "energy",
+      "year": 2024,
+      "status": "historical",
+      "type": "renewable_energy",
+      "description": "International energy reporting documented continued growth in renewable electricity capacity, led by solar and wind additions.",
+      "impact": "Shows the scale of the global energy transition and the importance of transmission and storage infrastructure.",
+      "people_or_organizations": [
+        "Energy agencies and national governments"
+      ],
+      "source": {
+        "name": "International Energy Agency",
+        "url": "https://www.iea.org/reports/renewables-2024"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "DIG-001",
+      "title": "Cloud computing services become widely available",
+      "theme": "digital",
+      "year": 2006,
+      "status": "historical",
+      "type": "cloud_computing",
+      "description": "Amazon Web Services launched services including EC2 and S3, helping popularize on-demand computing and storage over the internet.",
+      "impact": "Changed how organizations provision infrastructure and build scalable digital services.",
+      "people_or_organizations": [
+        "Amazon Web Services"
+      ],
+      "source": {
+        "name": "Computer History Museum",
+        "url": "https://www.computerhistory.org/timeline/2006/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "DIG-002",
+      "title": "The iPhone popularizes the modern touchscreen smartphone",
+      "theme": "digital",
+      "year": 2007,
+      "status": "historical",
+      "type": "mobile_computing",
+      "description": "Apple introduced the iPhone, combining a phone, internet browser, media player and multi-touch interface.",
+      "impact": "Helped reshape mobile computing, app ecosystems and everyday digital communication.",
+      "people_or_organizations": [
+        "Apple engineering and design teams"
+      ],
+      "source": {
+        "name": "Computer History Museum",
+        "url": "https://www.computerhistory.org/timeline/computers/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "DIG-003",
+      "title": "Bitcoin white paper introduces blockchain-based digital cash",
+      "theme": "digital",
+      "year": 2008,
+      "status": "historical",
+      "type": "blockchain",
+      "description": "The Bitcoin white paper described a peer-to-peer electronic cash system using a distributed ledger and proof-of-work.",
+      "impact": "Popularized blockchain as a design for decentralized transaction records, while also raising governance and energy-use debates.",
+      "people_or_organizations": [
+        "Satoshi Nakamoto (pseudonym)"
+      ],
+      "source": {
+        "name": "Bitcoin white paper",
+        "url": "https://bitcoin.org/bitcoin.pdf"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "DIG-004",
+      "title": "Kubernetes open-sourced",
+      "theme": "digital",
+      "year": 2014,
+      "status": "historical",
+      "type": "cloud_native",
+      "description": "Google released Kubernetes as an open-source system for automating deployment, scaling and management of containerized applications.",
+      "impact": "Became a major platform for cloud-native application orchestration.",
+      "people_or_organizations": [
+        "Google and open-source community"
+      ],
+      "source": {
+        "name": "Kubernetes",
+        "url": "https://kubernetes.io/blog/2014/06/first-kubernetes-release/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "DIG-005",
+      "title": "NIST publishes Cybersecurity Framework",
+      "theme": "digital",
+      "year": 2014,
+      "status": "historical",
+      "type": "cybersecurity",
+      "description": "NIST released a framework to help organizations understand, assess, prioritize and communicate cybersecurity risk.",
+      "impact": "Provided a widely used structure for cybersecurity programmes across sectors.",
+      "people_or_organizations": [
+        "NIST"
+      ],
+      "source": {
+        "name": "NIST",
+        "url": "https://www.nist.gov/timeline"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "DIG-006",
+      "title": "5G networks begin commercial deployment",
+      "theme": "digital",
+      "year": 2019,
+      "status": "historical",
+      "type": "telecommunications",
+      "description": "Commercial 5G networks began deployment, promising higher data rates, lower latency in suitable conditions and support for more connected devices.",
+      "impact": "Expanded the possibilities for connected devices, industrial applications and mobile broadband.",
+      "people_or_organizations": [
+        "Telecommunications standards bodies and operators"
+      ],
+      "source": {
+        "name": "ITU",
+        "url": "https://www.itu.int/itu-r/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "DIG-007",
+      "title": "Zero Trust Architecture guidance published",
+      "theme": "digital",
+      "year": 2020,
+      "status": "historical",
+      "type": "cybersecurity",
+      "description": "NIST published SP 800-207, describing a Zero Trust Architecture model that avoids implicit trust based solely on network location.",
+      "impact": "Influenced modern enterprise security architecture and identity-centric access controls.",
+      "people_or_organizations": [
+        "NIST"
+      ],
+      "source": {
+        "name": "NIST",
+        "url": "https://www.nist.gov/itl"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "DIG-008",
+      "title": "Post-quantum cryptography standards released",
+      "theme": "digital",
+      "year": 2024,
+      "status": "historical",
+      "type": "cybersecurity_quantum",
+      "description": "NIST released its first finalized post-quantum cryptography standards, designed to protect information against future quantum-computer attacks.",
+      "impact": "Started a practical transition toward cryptographic systems designed to resist quantum threats.",
+      "people_or_organizations": [
+        "NIST",
+        "International cryptography research community"
+      ],
+      "source": {
+        "name": "NIST",
+        "url": "https://www.nist.gov/timeline"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "DIG-009",
+      "title": "Quantum computing research advances",
+      "theme": "digital",
+      "year": 2019,
+      "status": "historical",
+      "type": "quantum_computing",
+      "description": "Experimental quantum processors and algorithms advanced, renewing research into the potential and limitations of quantum computation.",
+      "impact": "Expanded a field with potential applications in chemistry, optimization and fundamental science, while practical advantage remains task-dependent.",
+      "people_or_organizations": [
+        "Academic and industrial quantum research teams"
+      ],
+      "source": {
+        "name": "NIST",
+        "url": "https://www.nist.gov/timeline"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "DIG-010",
+      "title": "SHA-3 cryptographic hash standard published",
+      "theme": "digital",
+      "year": 2015,
+      "status": "historical",
+      "type": "cybersecurity",
+      "description": "NIST published SHA-3, based on the Keccak algorithm selected after an international competition.",
+      "impact": "Added a standardized cryptographic hash family for security applications.",
+      "people_or_organizations": [
+        "Keccak team",
+        "NIST"
+      ],
+      "source": {
+        "name": "NIST Cybersecurity History",
+        "url": "https://csrc.nist.gov/nist-cyber-history"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "SPA-001",
+      "title": "New Horizons launches toward Pluto",
+      "theme": "space",
+      "year": 2006,
+      "status": "historical",
+      "type": "planetary_exploration",
+      "description": "NASA launched New Horizons on a mission to study Pluto and the Kuiper Belt, later returning the first close-up observations of Pluto.",
+      "impact": "Transformed scientific understanding of Pluto and distant icy worlds.",
+      "people_or_organizations": [
+        "NASA New Horizons team"
+      ],
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/mission/new-horizons/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "SPA-002",
+      "title": "Kepler discovers thousands of exoplanet candidates",
+      "theme": "space",
+      "year": 2009,
+      "status": "historical",
+      "type": "astronomy",
+      "description": "NASA's Kepler mission began monitoring stars for small brightness changes caused by transiting planets.",
+      "impact": "Revolutionized exoplanet science and showed that planets are common around stars.",
+      "people_or_organizations": [
+        "NASA Kepler team"
+      ],
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/mission/kepler/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "SPA-003",
+      "title": "Rosetta and Philae explore a comet",
+      "theme": "space",
+      "year": 2014,
+      "status": "historical",
+      "type": "planetary_exploration",
+      "description": "ESA's Rosetta mission rendezvoused with comet 67P/Churyumov-Gerasimenko, and its Philae lander made the first landing on a comet.",
+      "impact": "Provided close-up measurements of a comet and insights into early Solar System material.",
+      "people_or_organizations": [
+        "European Space Agency Rosetta team"
+      ],
+      "source": {
+        "name": "ESA",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "SPA-004",
+      "title": "First image of a black hole released",
+      "theme": "space",
+      "year": 2019,
+      "status": "historical",
+      "type": "astrophysics",
+      "description": "The Event Horizon Telescope collaboration released the first image of the shadow of a black hole, in galaxy M87.",
+      "impact": "Provided a landmark observational test of black-hole models and general relativity in extreme conditions.",
+      "people_or_organizations": [
+        "Event Horizon Telescope Collaboration"
+      ],
+      "source": {
+        "name": "Event Horizon Telescope",
+        "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "SPA-005",
+      "title": "Perseverance rover lands on Mars",
+      "theme": "space",
+      "year": 2021,
+      "status": "historical",
+      "type": "planetary_exploration",
+      "description": "NASA's Perseverance rover landed in Jezero Crater to study ancient environments and collect samples for possible future return.",
+      "impact": "Advanced the search for signs of ancient microbial life and prepared a new planetary sample campaign.",
+      "people_or_organizations": [
+        "NASA JPL Perseverance team"
+      ],
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/mission/mars-2020-perseverance/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "SPA-006",
+      "title": "Ingenuity makes powered flight on another planet",
+      "theme": "space",
+      "year": 2021,
+      "status": "historical",
+      "type": "aerospace_robotics",
+      "description": "NASA's Ingenuity helicopter completed the first powered, controlled flight on another planet.",
+      "impact": "Demonstrated aerial mobility as a possible tool for future planetary exploration.",
+      "people_or_organizations": [
+        "NASA JPL Ingenuity team"
+      ],
+      "source": {
+        "name": "NASA JPL",
+        "url": "https://www.jpl.nasa.gov/missions/ingenuity-mars-helicopter/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "SPA-007",
+      "title": "James Webb Space Telescope begins science operations",
+      "theme": "space",
+      "year": 2022,
+      "status": "historical",
+      "type": "space_telescope",
+      "description": "After launching in December 2021 and completing commissioning, the James Webb Space Telescope began returning science observations of the early universe, stars and exoplanets.",
+      "impact": "Opened a new infrared view of the universe and enabled detailed studies of distant galaxies and planetary atmospheres.",
+      "people_or_organizations": [
+        "NASA",
+        "ESA",
+        "Canadian Space Agency"
+      ],
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/mission/webb/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "SPA-008",
+      "title": "DART demonstrates asteroid deflection",
+      "theme": "space",
+      "year": 2022,
+      "status": "historical",
+      "type": "planetary_defense",
+      "description": "NASA's DART spacecraft intentionally impacted the moonlet Dimorphos and changed its orbital period around Didymos.",
+      "impact": "Demonstrated a kinetic-impact technique as a potential component of planetary defence.",
+      "people_or_organizations": [
+        "NASA DART team"
+      ],
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/mission/dart/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "SPA-009",
+      "title": "Artemis I tests a new lunar exploration system",
+      "theme": "space",
+      "year": 2022,
+      "status": "historical",
+      "type": "human_spaceflight",
+      "description": "NASA's uncrewed Artemis I mission tested the Space Launch System rocket and Orion spacecraft on a flight around the Moon.",
+      "impact": "Provided a major test of systems intended to support future crewed lunar missions.",
+      "people_or_organizations": [
+        "NASA Artemis team"
+      ],
+      "source": {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/mission/artemis-i/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "SPA-010",
+      "title": "Euclid space telescope begins mapping the dark universe",
+      "theme": "space",
+      "year": 2023,
+      "status": "historical",
+      "type": "cosmology",
+      "description": "ESA's Euclid mission began surveying galaxies to investigate dark matter and dark energy through large-scale cosmic mapping.",
+      "impact": "Will provide a major dataset for studying the geometry and evolution of the universe.",
+      "people_or_organizations": [
+        "European Space Agency Euclid team"
+      ],
+      "source": {
+        "name": "ESA",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/Euclid"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HUM-001",
+      "title": "Open online courses expand access to education",
+      "theme": "humanity",
+      "year": 2012,
+      "status": "historical",
+      "type": "education_innovation",
+      "description": "Massive open online courses became more visible globally, allowing large numbers of learners to access university-level material online.",
+      "impact": "Expanded flexible learning opportunities while highlighting digital access and completion challenges.",
+      "people_or_organizations": [
+        "Universities and open-learning platforms"
+      ],
+      "source": {
+        "name": "UNESCO",
+        "url": "https://www.unesco.org/en/digital-education"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HUM-002",
+      "title": "UN Sustainable Development Goals adopted",
+      "theme": "humanity",
+      "year": 2015,
+      "status": "historical",
+      "type": "global_cooperation",
+      "description": "The United Nations adopted the 2030 Agenda and its 17 Sustainable Development Goals.",
+      "impact": "Created a shared global framework addressing poverty, health, education, inequality, climate and institutions.",
+      "people_or_organizations": [
+        "United Nations Member States"
+      ],
+      "source": {
+        "name": "United Nations",
+        "url": "https://sdgs.un.org/goals"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HUM-003",
+      "title": "Paris Agreement establishes global climate framework",
+      "theme": "humanity",
+      "year": 2015,
+      "status": "historical",
+      "type": "climate_cooperation",
+      "description": "The Paris Agreement established a global process for countries to submit and strengthen climate commitments.",
+      "impact": "Connected climate science, international policy and public action in a shared framework.",
+      "people_or_organizations": [
+        "UNFCCC parties"
+      ],
+      "source": {
+        "name": "UNFCCC",
+        "url": "https://unfccc.int/process-and-meetings/the-paris-agreement"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HUM-004",
+      "title": "WHO launches global disability action framework",
+      "theme": "humanity",
+      "year": 2014,
+      "status": "historical",
+      "type": "inclusion",
+      "description": "The World Health Organization's disability action plan supported efforts to improve health services, rehabilitation and inclusion for people with disabilities.",
+      "impact": "Strengthened the global policy focus on disability inclusion and access to health and rehabilitation.",
+      "people_or_organizations": [
+        "World Health Organization",
+        "Member States"
+      ],
+      "source": {
+        "name": "WHO",
+        "url": "https://www.who.int/health-topics/disability"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HUM-005",
+      "title": "UN Convention on the Rights of Persons with Disabilities continues implementation",
+      "theme": "humanity",
+      "year": 2008,
+      "status": "historical",
+      "type": "human_rights",
+      "description": "The Convention on the Rights of Persons with Disabilities entered into force in 2008, setting an international framework for disability rights and inclusion.",
+      "impact": "Helped shift disability policy toward rights, accessibility, participation and equal opportunity.",
+      "people_or_organizations": [
+        "United Nations",
+        "States Parties",
+        "Organizations of persons with disabilities"
+      ],
+      "source": {
+        "name": "United Nations",
+        "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HUM-006",
+      "title": "Global accessibility standards for web content evolve",
+      "theme": "humanity",
+      "year": 2018,
+      "status": "historical",
+      "type": "digital_accessibility",
+      "description": "WCAG 2.1 added success criteria addressing mobile accessibility, low vision and cognitive or learning disabilities.",
+      "impact": "Gave developers and organizations clearer guidance for making digital services more accessible.",
+      "people_or_organizations": [
+        "W3C Web Accessibility Initiative"
+      ],
+      "source": {
+        "name": "W3C",
+        "url": "https://www.w3.org/TR/WCAG21/"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HUM-007",
+      "title": "COVID-19 accelerates digital collaboration and remote learning",
+      "theme": "humanity",
+      "year": 2020,
+      "status": "historical",
+      "type": "social_technology",
+      "description": "The COVID-19 pandemic accelerated adoption of remote work, online learning and digital collaboration tools around the world.",
+      "impact": "Changed work and education practices while exposing inequalities in connectivity and digital access.",
+      "people_or_organizations": [
+        "Schools, employers, public institutions and technology providers"
+      ],
+      "source": {
+        "name": "UNESCO",
+        "url": "https://www.unesco.org/en/covid-19/education-response"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HUM-008",
+      "title": "UNESCO Recommendation on the Ethics of AI adopted",
+      "theme": "humanity",
+      "year": 2021,
+      "status": "historical",
+      "type": "ai_governance",
+      "description": "UNESCO member states adopted a global recommendation addressing ethical principles for AI, including human rights, transparency and fairness.",
+      "impact": "Provided an international normative framework for responsible AI development and use.",
+      "people_or_organizations": [
+        "UNESCO Member States"
+      ],
+      "source": {
+        "name": "UNESCO",
+        "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HUM-009",
+      "title": "Assistive technology access recognized as a global priority",
+      "theme": "humanity",
+      "year": 2022,
+      "status": "historical",
+      "type": "assistive_technology",
+      "description": "WHO and UNICEF highlighted the need to improve access to assistive technology such as wheelchairs, hearing aids, prostheses and digital support tools.",
+      "impact": "Emphasized that technology only improves inclusion when people can access, afford and use it.",
+      "people_or_organizations": [
+        "WHO",
+        "UNICEF"
+      ],
+      "source": {
+        "name": "WHO",
+        "url": "https://www.who.int/health-topics/assistive-technology"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    },
+    {
+      "id": "HUM-010",
+      "title": "Global digital public infrastructure gains policy attention",
+      "theme": "humanity",
+      "year": 2023,
+      "status": "historical",
+      "type": "digital_public_goods",
+      "description": "International policy discussions increasingly emphasized digital public infrastructure, including digital identity, payment systems and data exchange built with safeguards.",
+      "impact": "Highlights how shared digital foundations can support public services, while requiring privacy, security and inclusion protections.",
+      "people_or_organizations": [
+        "United Nations and national governments"
+      ],
+      "source": {
+        "name": "United Nations",
+        "url": "https://www.un.org/techenvoy/global-digital-compact"
+      },
+      "media": {
+        "image_url": null,
+        "license": "To be selected and checked before publication"
+      },
+      "validation_status": "review_required",
+      "confidence_note": "source-linked"
+    }
+  ]
+}

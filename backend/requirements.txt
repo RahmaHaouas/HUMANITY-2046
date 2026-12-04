@@ -1,0 +1,10 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+python-dotenv>=1.0
+httpx>=0.27
+# Vector search (optional at runtime: the server falls back to BM25 if it cannot start)
+chromadb>=1.0
+# LLM providers (optional: used only when an API key is set in .env)
+google-genai>=1.0
+anthropic>=0.40
